@@ -1,0 +1,13 @@
+Model,Attribute,Group,Approval_Rate,Sample_Size
+KNN,Gender,Female,0.868421052631579,38
+KNN,Gender,Male,0.8068965517241379,145
+KNN,Marital_Status,Yes,0.825,120
+KNN,Marital_Status,No,0.8095238095238095,63
+Decision Tree,Gender,Female,0.6578947368421053,38
+Decision Tree,Gender,Male,0.7379310344827587,145
+Decision Tree,Marital_Status,Yes,0.7333333333333333,120
+Decision Tree,Marital_Status,No,0.6984126984126984,63
+Random Forest,Gender,Female,0.7368421052631579,38
+Random Forest,Gender,Male,0.7931034482758621,145
+Random Forest,Marital_Status,Yes,0.8166666666666667,120
+Random Forest,Marital_Status,No,0.7142857142857143,63

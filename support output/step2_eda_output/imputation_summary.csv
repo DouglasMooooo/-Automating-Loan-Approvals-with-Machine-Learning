@@ -1,0 +1,8 @@
+﻿column,strategy,fill_value,indicator
+Gender,mode,Male,
+Marital_Status,mode,Yes,
+Independent_Worker,mode,No,
+Amount_Requested,median,127.5,
+Term,median,360.0,
+Number_of_Dependents,median,0.0,
+Credit_History,mode+indicator,1,Credit_History_missing

@@ -1,0 +1,5 @@
+﻿,Number_of_Dependents,Number_of_Dependents,Number_of_Dependents,Number_of_Dependents,Applicant_Income,Applicant_Income,Applicant_Income,Applicant_Income,Coapplicant_Income,Coapplicant_Income,Coapplicant_Income,Coapplicant_Income,Amount_Requested,Amount_Requested,Amount_Requested,Amount_Requested,Term,Term,Term,Term,Credit_History,Credit_History,Credit_History,Credit_History
+,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std,count
+Approval_Status,,,,,,,,,,,,,,,,,,,,,,,,
+N,0.7291666666666666,0.0,1.0127890749295652,192,5446.119791666667,3833.5,6819.657156267485,192,1877.875,267.5,4384.241630589339,192,149.90364583333334,127.5,83.53874755261327,192,344.5625,360.0,68.19940158801506,192,0.5729166666666666,1.0,0.49594780308585834,192
+Y,0.7511961722488039,0.0,1.0108813282208273,418,5401.55023923445,3813.0,5788.500322560286,418,1504.6363636363637,1223.0,1932.1951512369264,418,144.061004784689,127.25,84.8062426209132,418,341.2535885167464,360.0,62.97072365354696,418,0.9832535885167464,1.0,0.12847356118028114,418

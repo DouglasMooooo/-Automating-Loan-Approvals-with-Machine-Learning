@@ -1,0 +1,5 @@
+﻿Gender,Approval_Rate_%,Slice_Column,Marital_Status
+Female,66.96428571428571,Gender,
+Male,68.87550200803213,Gender,
+,62.735849056603776,Marital_Status,No
+,71.60804020100502,Marital_Status,Yes

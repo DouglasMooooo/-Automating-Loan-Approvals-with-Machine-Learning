@@ -1,0 +1,9 @@
+﻿column,unique,top,freq,missing
+Loan_ID,610,LP00031,1,0
+Gender,2,Male,485,13
+Marital_Status,2,Yes,395,3
+Number_of_Dependents,4,0,343,15
+Education_Level,2,Graduate,478,0
+Independent_Worker,2,No,496,32
+Location,3,Semiurban,233,0
+Approval_Status,2,Y,418,0
